@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atividade — Complete a classe Tailwind</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- Estilos dos "resultados esperados". NÃO precisa mexer neste arquivo. -->
+  <link rel="stylesheet" href="respostas.css" />
+</head>
+
+<!--
+  ================================================================
+  ATIVIDADE: COMPLETE A CLASSE QUE FALTA (30 exercícios)
+  ================================================================
+  Como fazer:
+  1. Deixe este arquivo e o respostas.css na MESMA pasta.
+  2. Abra este arquivo no navegador E no editor (VS Code).
+  3. Leia o enunciado do exercício na página.
+  4. Procure aqui no código o comentário ✏️ EXERCÍCIO X.
+  5. Escreva as classes que faltam DENTRO das aspas do class="".
+  6. Salve (Ctrl+S), atualize o navegador (F5) e compare com o esperado.
+  ================================================================
+-->
+
+<body class="bg-slate-100 min-h-screen p-6">
+
+  <header class="max-w-4xl mx-auto mb-4 text-center">
+    <h1 class="text-3xl font-bold text-slate-800">🎯 Atividade: Complete a classe que falta</h1>
+    <p class="text-slate-600 mt-2">
+      Cada exercício tem um elemento <b>incompleto</b>. Abra este arquivo no editor, procure o comentário
+      <code class="bg-slate-200 px-1 rounded">✏️ EXERCÍCIO X</code> e escreva as classes do Tailwind
+      dentro do <code class="bg-slate-200 px-1 rounded">class=""</code>.
+    </p>
+    <p class="text-sm text-slate-500 mt-1">Seu objetivo: deixar “Seu resultado” igual ao “Resultado esperado”. Use o guia de classes!</p>
+  </header>
+
+  <main class="max-w-4xl mx-auto space-y-6">
+
+    <div class="pt-6">
+      <h2 class="text-2xl font-bold text-slate-800">Parte 1 — Cor, tamanho e arredondamento</h2>
+      <p class="text-slate-600">Exercícios 1 a 15</p>
+    </div>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 1 — COR -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 1 · Cor</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">O botão “Enviar” está invisível. Dê a ele um fundo azul forte.</h2>
+      <p class="mt-2 text-sm text-slate-600 bg-amber-50 border-l-4 border-amber-400 px-3 py-2 rounded">💡 <b>Dica:</b> No Tailwind, as classes de fundo começam com as duas primeiras letras de <i>background</i>, seguidas do nome da cor e de um número que indica o quão escuro é o tom.</p>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 1 -->
+          <button class="text-white font-semibold px-6 py-2 rounded-lg bg-blue-700 ">Enviar</button>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <button class="esperado-01">Enviar</button>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 2 — COR -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase  ">Exercício 2 · Cor</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">Uma mensagem de erro precisa chamar atenção. Pinte o texto de vermelho.</h2>
+      <p class="mt-2 text-sm text-slate-600 bg-amber-50 border-l-4 border-amber-400 px-3 py-2 rounded" >💡 <b>Dica:</b> A mesma palavra usada para mudar o <i>tamanho</i> da fonte também é usada para mudar a <i>cor</i> da fonte.</p>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 2 -->
+          <p class="font-semibold text-red-700"  >⚠️ Senha incorreta!</p>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <p class="esperado-02">⚠️ Senha incorreta!</p>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 3 — TAMANHO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 3 · Tamanho</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">O título está pequeno demais. Deixe-o do mesmo tamanho do resultado esperado.</h2>
+      <p class="mt-2 text-sm text-slate-600 bg-amber-50 border-l-4 border-amber-400 px-3 py-2 rounded">💡 <b>Dica:</b> Os tamanhos de fonte seguem a lógica das roupas: sm, base, lg, xl… e depois os números crescem antes do xl. Teste alguns até acertar.</p>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 3 -->
+          <h3 class="text-4xl font-bold text-black-700 ">Bem-vindo!</h3>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <h3 class=  "esperado-03">Bem-vindo!</h3>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 4 — TAMANHO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 4 · Tamanho</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">O botão “Comprar” está espremido. Dê espaço interno a ele igual ao esperado.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 4 -->
+          <button class="bg-emerald-600 p-3 py-3 px-7 text-white font-semibold rounded-lg ">Comprar</button>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <button class="esperado-04">Comprar</button>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 5 — ARREDONDAMENTO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 5 · Arredondamento</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">Transforme o quadrado em um avatar perfeitamente redondo.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 5 -->
+          <div class="size-20 bg-purple-500 text-white text-2xl font-bold flex items-center rounded-full justify-center ">GA</div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-05">GA</div>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 6 — ARREDONDAMENTO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 6 · Arredondamento</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">Deixe o card com cantos bem arredondados e uma sombra, para ele “flutuar” na tela.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 6 -->
+          <div class="bg-white w-56 p-4 border rounded-lg shadow-lg ">
+            <p class="font-bold text-slate-800">Plano Pro</p>
+            <p class="text-slate-500 text-sm">R$ 29,90/mês</p>
+          </div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-06">
+            <p class="t1">Plano Pro</p>
+            <p class="t2">R$ 29,90/mês</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 7 — COR -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 7 · Cor</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">A etiqueta “Ativo” precisa de um fundo verde bem clarinho e o texto em verde escuro.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 7 -->
+          <span class="px-3 py-1 rounded-full text-sm font-semibold ">Ativo</span>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <span class="esperado-07">Ativo</span>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 8 — COR -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 8 · Cor</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">Não dá para ver onde o campo começa e termina. Coloque uma borda azul mais grossa nele.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 8 -->
+          <input type="text" placeholder="Seu e-mail" class="w-64 px-3 py-2 rounded-lg " />
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <input type="text" placeholder="Seu e-mail" class="esperado-08" />
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 9 — TAMANHO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 9 · Tamanho</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">A barra de progresso deve mostrar que a tarefa está 75% concluída.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <div class="w-64 h-4 bg-slate-200 rounded-full overflow-hidden">
+            <!-- ✏️ EXERCÍCIO 9 (na barra azul) -->
+            <div class="h-full bg-blue-600 rounded-full "></div>
+          </div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-09"><div class="barra"></div></div>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 10 — TAMANHO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 10 · Tamanho</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">O quadrado rosa sumiu! Ele não tem largura nem altura. Faça ele aparecer do tamanho do esperado (96px de lado).</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 10 -->
+          <div class="bg-rose-500 rounded-lg "></div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-10"></div>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 11 — COR -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 11 · Cor</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">Este botão está desabilitado. Deixe-o “apagado”, meio transparente.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 11 -->
+          <button class="bg-blue-600 text-white px-6 py-2 rounded-lg ">Indisponível</button>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <button class="esperado-11">Indisponível</button>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 12 — ARREDONDAMENTO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 12 · Arredondamento</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">As duas partes devem formar um card só: arredonde apenas os cantos de cima da parte azul e apenas os de baixo da parte branca.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <div>
+            <!-- ✏️ EXERCÍCIO 12 (parte azul) -->
+            <div class="w-56 h-20 bg-cyan-500 "></div>
+            <!-- ✏️ EXERCÍCIO 12 (parte branca) -->
+            <div class="w-56 p-3 bg-white border border-slate-200 ">Tênis esportivo</div>
+          </div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div>
+            <div class="esperado-12a"></div>
+            <div class="esperado-12b">Tênis esportivo</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 13 — TAMANHO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 13 · Tamanho</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">O preço precisa de destaque: deixe-o bem maior e em negrito.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 13 -->
+          <p class="text-slate-800 ">R$ 49,90</p>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <p class="esperado-13">R$ 49,90</p>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 14 — COR -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 14 · Cor</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">Ao passar o mouse, o botão deve ficar mais escuro. Passe o mouse no resultado esperado para ver.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 14 -->
+          <button class="bg-blue-600 text-white px-6 py-2 rounded-lg ">Passe o mouse</button>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <button class="esperado-14">Passe o mouse</button>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 15 — TAMANHO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 15 · Tamanho</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">Os dois parágrafos estão grudados. Afaste o segundo do primeiro, igual ao esperado.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <div class="w-64">
+            <p class="text-slate-700">Primeiro parágrafo do texto.</p>
+            <!-- ✏️ EXERCÍCIO 15 -->
+            <p class="text-slate-700 ">Segundo parágrafo do texto.</p>
+          </div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-15">
+            <p>Primeiro parágrafo do texto.</p>
+            <p class="p2">Segundo parágrafo do texto.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="pt-6">
+      <h2 class="text-2xl font-bold text-slate-800">Parte 2 — Posicionamento</h2>
+      <p class="text-slate-600">Exercícios 16 a 30</p>
+    </div>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 16 — POSIÇÃO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 16 · Posição</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">Coloque o campo e o botão lado a lado, com um pequeno espaço entre eles.</h2>
+      <p class="mt-2 text-sm text-slate-600 bg-amber-50 border-l-4 border-amber-400 px-3 py-2 rounded">💡 <b>Dica:</b> Quem organiza os filhos é sempre o <b>pai</b>. Transforme a div em um “container flexível” e procure a classe que cria espaço entre os filhos.</p>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 16 (na div que envolve) -->
+          <div class="">
+            <input type="text" placeholder="Nova tarefa" class="block w-48 border border-slate-300 rounded-lg px-3 py-2 bg-white" />
+            <button class="block bg-blue-600 text-white px-4 py-2 rounded-lg">Adicionar</button>
+          </div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-16">
+            <input type="text" placeholder="Nova tarefa" />
+            <button>Adicionar</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 17 — POSIÇÃO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 17 · Posição</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">Centralize o texto bem no meio da caixa amarela, na horizontal e na vertical.</h2>
+      <p class="mt-2 text-sm text-slate-600 bg-amber-50 border-l-4 border-amber-400 px-3 py-2 rounded">💡 <b>Dica:</b> Uma classe liga o modo flex. Depois você precisa alinhar nos <b>dois eixos</b>: um deles usa a família <i>items</i>, o outro usa a família <i>justify</i>.</p>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 17 -->
+          <div class="w-full h-32 bg-amber-100 rounded-lg ">
+            <p class="font-bold text-amber-800">Estou no centro?</p>
+          </div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-17"><p>Estou no centro?</p></div>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 18 — POSIÇÃO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 18 · Posição</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">Os itens estão em linha. Empilhe-os um embaixo do outro, com espaço entre eles.</h2>
+      <p class="mt-2 text-sm text-slate-600 bg-amber-50 border-l-4 border-amber-400 px-3 py-2 rounded">💡 <b>Dica:</b> O flex organiza em linha por padrão, mas dá para mudar a <b>direção</b> dele.</p>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 18 -->
+          <div class="">
+            <span class="bg-indigo-500 text-white px-4 py-2 rounded-lg">Item 1</span>
+            <span class="bg-indigo-500 text-white px-4 py-2 rounded-lg">Item 2</span>
+            <span class="bg-indigo-500 text-white px-4 py-2 rounded-lg">Item 3</span>
+          </div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-18"><span>Item 1</span><span>Item 2</span><span>Item 3</span></div>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 19 — POSIÇÃO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 19 · Posição</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">Monte a barra de navegação: o logo fica em uma ponta, o menu na outra, tudo alinhado no meio da altura.</h2>
+      <p class="mt-2 text-sm text-slate-600 bg-amber-50 border-l-4 border-amber-400 px-3 py-2 rounded">💡 <b>Dica:</b> Entre as opções da família <i>justify</i>, existe uma que joga o primeiro filho para um lado e o último para o outro.</p>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 19 (na nav) -->
+          <nav class="w-full bg-slate-800 text-white px-4 py-3 rounded-lg ">
+            <span class="font-bold">MeuSite</span>
+            <div class="flex gap-4 text-sm">
+              <a href="#">Início</a><a href="#">Sobre</a><a href="#">Contato</a>
+            </div>
+          </nav>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <nav class="esperado-19">
+            <span class="logo">MeuSite</span>
+            <div class="menu"><a href="#">Início</a><a href="#">Sobre</a><a href="#">Contato</a></div>
+          </nav>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 20 — POSIÇÃO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 20 · Posição</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">Coloque o número de notificações no canto superior direito do sino, “saindo” um pouco para fora.</h2>
+      <p class="mt-2 text-sm text-slate-600 bg-amber-50 border-l-4 border-amber-400 px-3 py-2 rounded">💡 <b>Dica:</b> O pai precisa virar a <b>referência</b> de posição, e o número precisa <b>sair do fluxo</b> normal. Para passar da borda, os valores de distância podem ser negativos.</p>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 20 (no pai) -->
+          <div class="">
+            <div class="size-12 bg-slate-200 rounded-xl flex items-center justify-center text-2xl">🔔</div>
+            <!-- ✏️ EXERCÍCIO 20 (no número) -->
+            <span class="bg-red-500 text-white text-xs font-bold size-5 rounded-full flex items-center justify-center ">3</span>
+          </div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-20">
+            <div class="sino">🔔</div>
+            <span class="num">3</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 21 — POSIÇÃO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 21 · Posição</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">Centralize o card branco horizontalmente dentro da faixa cinza.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <div class="w-full bg-slate-200 p-4 rounded-lg">
+            <!-- ✏️ EXERCÍCIO 21 -->
+            <div class="w-48 bg-white p-3 rounded-lg text-center ">Card</div>
+          </div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-21"><div class="card">Card</div></div>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 22 — POSIÇÃO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 22 · Posição</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">Os botões devem ficar no canto direito da faixa, com espaço entre eles, como no rodapé de um formulário.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 22 -->
+          <div class="w-full bg-slate-100 p-3 rounded-lg ">
+            <button class="bg-slate-300 px-4 py-2 rounded-lg">Cancelar</button>
+            <button class="bg-blue-600 text-white px-4 py-2 rounded-lg">Salvar</button>
+          </div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-22"><button class="b1">Cancelar</button><button class="b2">Salvar</button></div>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 23 — POSIÇÃO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 23 · Posição</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">Organize os 6 cartões em 3 colunas, com espaço entre eles.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 23 -->
+          <div class="w-full ">
+            <div class="bg-teal-600 text-white rounded-lg p-4 text-center">1</div>
+            <div class="bg-teal-600 text-white rounded-lg p-4 text-center">2</div>
+            <div class="bg-teal-600 text-white rounded-lg p-4 text-center">3</div>
+            <div class="bg-teal-600 text-white rounded-lg p-4 text-center">4</div>
+            <div class="bg-teal-600 text-white rounded-lg p-4 text-center">5</div>
+            <div class="bg-teal-600 text-white rounded-lg p-4 text-center">6</div>
+          </div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-23"><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div></div>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 24 — POSIÇÃO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 24 · Posição</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">O cartão laranja é o destaque: ele deve ocupar o espaço de duas colunas.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <div class="w-full grid grid-cols-3 gap-4">
+            <!-- ✏️ EXERCÍCIO 24 -->
+            <div class="bg-orange-400 text-white rounded-lg p-4 text-center ">Destaque</div>
+            <div class="bg-slate-300 rounded-lg p-4 text-center">A</div>
+            <div class="bg-slate-300 rounded-lg p-4 text-center">B</div>
+            <div class="bg-slate-300 rounded-lg p-4 text-center">C</div>
+            <div class="bg-slate-300 rounded-lg p-4 text-center">D</div>
+          </div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-24"><div class="d">Destaque</div><div>A</div><div>B</div><div>C</div><div>D</div></div>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 25 — POSIÇÃO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 25 · Posição</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">A camada escura “Esgotado” deve cobrir a caixa inteira, por cima do conteúdo.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <div class="relative w-64 h-40 bg-sky-200 rounded-lg overflow-hidden">
+            <p class="p-3 text-sky-900">Imagem do produto</p>
+            <!-- ✏️ EXERCÍCIO 25 -->
+            <div class="bg-black/50 text-white font-bold flex items-center justify-center ">Esgotado</div>
+          </div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-25"><p>Imagem do produto</p><div class="capa">Esgotado</div></div>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 26 — POSIÇÃO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 26 · Posição</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">A etiqueta de local deve ficar no canto inferior esquerdo da foto, um pouco afastada das bordas.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <div class="relative w-64 h-40 bg-slate-300 rounded-lg">
+            <!-- ✏️ EXERCÍCIO 26 -->
+            <span class="bg-white text-xs font-semibold px-2 py-1 rounded ">📍 São Paulo</span>
+          </div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-26"><span>📍 São Paulo</span></div>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 27 — POSIÇÃO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 27 · Posição</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">O campo de busca deve ocupar todo o espaço que sobra na linha, deixando o botão no final.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <div class="w-full flex gap-2">
+            <!-- ✏️ EXERCÍCIO 27 -->
+            <input type="text" placeholder="Buscar..." class="border border-slate-300 rounded-lg px-3 py-2 bg-white " />
+            <button class="bg-blue-600 text-white px-4 py-2 rounded-lg">🔍</button>
+          </div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-27"><input type="text" placeholder="Buscar..." /><button>🔍</button></div>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 28 — POSIÇÃO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 28 · Posição</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">Sem mudar a ordem das tags no HTML, faça a seta aparecer depois do texto.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 28 -->
+          <div class="flex items-center gap-2 bg-slate-100 px-4 py-2 rounded-lg ">
+            <span class="text-xl">➡️</span>
+            <span class="font-semibold">Próximo</span>
+          </div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-28"><span class="i">➡️</span><span class="t">Próximo</span></div>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 29 — POSIÇÃO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 29 · Posição</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">As etiquetas estão saindo da caixa. Faça as que não couberem continuarem na linha de baixo.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <!-- ✏️ EXERCÍCIO 29 -->
+          <div class="w-64 flex gap-2 bg-slate-100 p-2 rounded-lg ">
+            <span class="bg-purple-100 text-purple-700 text-sm px-3 py-1 rounded-full whitespace-nowrap">HTML</span>
+            <span class="bg-purple-100 text-purple-700 text-sm px-3 py-1 rounded-full whitespace-nowrap">CSS</span>
+            <span class="bg-purple-100 text-purple-700 text-sm px-3 py-1 rounded-full whitespace-nowrap">JavaScript</span>
+            <span class="bg-purple-100 text-purple-700 text-sm px-3 py-1 rounded-full whitespace-nowrap">React</span>
+            <span class="bg-purple-100 text-purple-700 text-sm px-3 py-1 rounded-full whitespace-nowrap">Tailwind</span>
+            <span class="bg-purple-100 text-purple-700 text-sm px-3 py-1 rounded-full whitespace-nowrap">Next.js</span>
+          </div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-29"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Tailwind</span><span>Next.js</span></div>
+        </div>
+      </div>
+    </section>
+    <!-- ============================================================ -->
+    <!-- EXERCÍCIO 30 — POSIÇÃO -->
+    <!-- ============================================================ -->
+    <section class="bg-white rounded-2xl shadow p-6">
+      <span class="text-xs font-bold text-cyan-600 uppercase">Exercício 30 · Posição</span>
+      <h2 class="text-lg font-bold text-slate-800 mt-1">Centralize a caixa amarela no meio exato da caixa escura. Regra: não vale usar flex nem grid.</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-4">
+        <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-slate-400">SEU RESULTADO</span>
+          <div class="relative w-64 h-40 bg-slate-800 rounded-lg">
+            <!-- ✏️ EXERCÍCIO 30 -->
+            <div class="bg-amber-400 font-bold px-4 py-2 rounded-lg ">Centro!</div>
+          </div>
+        </div>
+        <div class="bg-slate-50 border-2 border-green-400 rounded-xl p-6 flex flex-col items-center gap-3">
+          <span class="text-xs font-semibold text-green-600">RESULTADO ESPERADO</span>
+          <div class="esperado-30"><div class="caixa">Centro!</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center text-slate-400 text-sm mt-10">Terminou os 30? Chame o professor para conferir ✅</footer>
+</body>
+</html>

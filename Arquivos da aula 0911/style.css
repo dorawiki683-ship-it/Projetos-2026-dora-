@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #eee;
+  margin: 0;
+  padding: 24px;
+}
+
+h1 {
+  color: #1ed38a;
+}
+
+a {
+  color: #1ed38a;
+}
+
+.busca {
+  margin: 20px 0;
+}
+
+input,
+button {
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+}
+
+button {
+  background: #1ed38a;
+  cursor: pointer;
+}
+
+#lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.card {
+  background: #222;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.card h2 {
+  font-size: 16px;
+}

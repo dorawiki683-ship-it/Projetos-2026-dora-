@@ -1,0 +1,92 @@
+/* Estilos dos resultados esperados — não é preciso alterar este arquivo. */
+
+.esperado-01 { background:oklch(54.6% 0.245 262.881); color:#fff; font-weight:600; padding:.5rem 1.5rem; border-radius:.5rem; }
+
+.esperado-02 { font-weight:600; color:oklch(63.7% 0.237 25.331); }
+
+.esperado-03 { font-weight:700; color:oklch(27.9% 0.041 260.031); font-size:2.25rem; line-height:calc(2.5 / 2.25); }
+
+.esperado-04 { background:oklch(59.6% 0.145 163.225); color:#fff; font-weight:600; border-radius:.5rem; padding:.75rem 2rem; }
+
+.esperado-05 { width:5rem; height:5rem; background:oklch(62.7% 0.265 303.9); color:#fff; font-size:1.5rem; line-height:calc(2 / 1.5); font-weight:700; display:flex; align-items:center; justify-content:center; border-radius:9999px; }
+
+.esperado-06 { background:#fff; width:14rem; padding:1rem; border:1px solid oklch(92.9% 0.013 255.508); border-radius:1rem; box-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); }
+.esperado-06 .t1 { font-weight:700; color:oklch(27.9% 0.041 260.031); }
+.esperado-06 .t2 { color:oklch(55.4% 0.046 257.417); font-size:.875rem; line-height:calc(1.25 / .875); }
+
+.esperado-07 { padding:.25rem .75rem; border-radius:9999px; font-size:.875rem; line-height:calc(1.25 / .875); font-weight:600; background:oklch(96.2% 0.044 156.743); color:oklch(52.7% 0.154 150.069); }
+
+.esperado-08 { width:16rem; padding:.5rem .75rem; border-radius:.5rem; border:2px solid oklch(62.3% 0.214 259.815); }
+
+.esperado-09 { width:16rem; height:1rem; background:oklch(92.9% 0.013 255.508); border-radius:9999px; overflow:hidden; }
+.esperado-09 .barra { height:100%; background:oklch(54.6% 0.245 262.881); border-radius:9999px; width:75%; }
+
+.esperado-10 { background:oklch(64.5% 0.246 16.439); border-radius:.5rem; width:6rem; height:6rem; }
+
+.esperado-11 { background:oklch(54.6% 0.245 262.881); color:#fff; padding:.5rem 1.5rem; border-radius:.5rem; opacity:.5; }
+
+.esperado-12a { width:14rem; height:5rem; background:oklch(71.5% 0.143 215.221); border-radius:.75rem .75rem 0 0; }
+.esperado-12b { width:14rem; padding:.75rem; background:#fff; border:1px solid oklch(92.9% 0.013 255.508); border-radius:0 0 .75rem .75rem; }
+
+.esperado-13 { color:oklch(27.9% 0.041 260.031); font-size:1.875rem; line-height:calc(2.25 / 1.875); font-weight:700; }
+
+.esperado-14 { background:oklch(54.6% 0.245 262.881); color:#fff; padding:.5rem 1.5rem; border-radius:.5rem; }
+.esperado-14:hover { background:oklch(42.4% 0.199 265.638); }
+
+.esperado-15 { width:16rem; }
+.esperado-15 p { color:oklch(37.2% 0.044 257.287); }
+.esperado-15 .p2 { margin-top:1.5rem; }
+
+.esperado-16 { display:flex; gap:.5rem; }
+.esperado-16 input { display:block; width:12rem; border:1px solid oklch(86.9% 0.022 252.894); border-radius:.5rem; padding:.5rem .75rem; background:#fff; }
+.esperado-16 button { display:block; background:oklch(54.6% 0.245 262.881); color:#fff; padding:.5rem 1rem; border-radius:.5rem; }
+
+.esperado-17 { width:100%; height:8rem; background:oklch(96.2% 0.059 95.617); border-radius:.5rem; display:flex; align-items:center; justify-content:center; }
+.esperado-17 p { font-weight:700; color:oklch(47.3% 0.137 46.201); }
+
+.esperado-18 { display:flex; flex-direction:column; gap:.75rem; }
+.esperado-18 span { background:oklch(58.5% 0.233 277.117); color:#fff; padding:.5rem 1rem; border-radius:.5rem; }
+
+.esperado-19 { width:100%; background:oklch(27.9% 0.041 260.031); color:#fff; padding:.75rem 1rem; border-radius:.5rem; display:flex; justify-content:space-between; align-items:center; }
+.esperado-19 .logo { font-weight:700; }
+.esperado-19 .menu { display:flex; gap:1rem; font-size:.875rem; line-height:calc(1.25 / .875); }
+
+.esperado-20 { position:relative; }
+.esperado-20 .sino { width:3rem; height:3rem; background:oklch(92.9% 0.013 255.508); border-radius:.75rem; display:flex; align-items:center; justify-content:center; font-size:1.5rem; line-height:calc(2 / 1.5); }
+.esperado-20 .num { background:oklch(63.7% 0.237 25.331); color:#fff; font-size:.75rem; line-height:calc(1 / .75); font-weight:700; width:1.25rem; height:1.25rem; border-radius:9999px; display:flex; align-items:center; justify-content:center; position:absolute; top:-.5rem; right:-.5rem; }
+
+.esperado-21 { width:100%; background:oklch(92.9% 0.013 255.508); padding:1rem; border-radius:.5rem; }
+.esperado-21 .card { width:12rem; background:#fff; padding:.75rem; border-radius:.5rem; text-align:center; margin-left:auto; margin-right:auto; }
+
+.esperado-22 { width:100%; background:oklch(96.8% 0.007 247.896); padding:.75rem; border-radius:.5rem; display:flex; justify-content:flex-end; gap:.5rem; }
+.esperado-22 button { padding:.5rem 1rem; border-radius:.5rem; }
+.esperado-22 .b1 { background:oklch(86.9% 0.022 252.894); }
+.esperado-22 .b2 { background:oklch(54.6% 0.245 262.881); color:#fff; }
+
+.esperado-23 { width:100%; display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:1rem; }
+.esperado-23 div { background:oklch(60% 0.118 184.704); color:#fff; border-radius:.5rem; padding:1rem; text-align:center; }
+
+.esperado-24 { width:100%; display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:1rem; }
+.esperado-24 div { background:oklch(86.9% 0.022 252.894); border-radius:.5rem; padding:1rem; text-align:center; }
+.esperado-24 .d { background:oklch(75% 0.183 55.934); color:#fff; grid-column:span 2 / span 2; }
+
+.esperado-25 { position:relative; width:16rem; height:10rem; background:oklch(90.1% 0.058 230.902); border-radius:.5rem; overflow:hidden; }
+.esperado-25 p { padding:.75rem; color:oklch(39.1% 0.09 240.876); }
+.esperado-25 .capa { background:rgb(0 0 0 / .5); color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; position:absolute; inset:0; }
+
+.esperado-26 { position:relative; width:16rem; height:10rem; background:oklch(86.9% 0.022 252.894); border-radius:.5rem; }
+.esperado-26 span { background:#fff; font-size:.75rem; line-height:calc(1 / .75); font-weight:600; padding:.25rem .5rem; border-radius:.25rem; position:absolute; bottom:.5rem; left:.5rem; }
+
+.esperado-27 { width:100%; display:flex; gap:.5rem; }
+.esperado-27 input { border:1px solid oklch(86.9% 0.022 252.894); border-radius:.5rem; padding:.5rem .75rem; background:#fff; flex:1; }
+.esperado-27 button { background:oklch(54.6% 0.245 262.881); color:#fff; padding:.5rem 1rem; border-radius:.5rem; }
+
+.esperado-28 { display:flex; align-items:center; gap:.5rem; background:oklch(96.8% 0.007 247.896); padding:.5rem 1rem; border-radius:.5rem; flex-direction:row-reverse; }
+.esperado-28 .i { font-size:1.25rem; line-height:calc(1.75 / 1.25); }
+.esperado-28 .t { font-weight:600; }
+
+.esperado-29 { width:16rem; display:flex; gap:.5rem; background:oklch(96.8% 0.007 247.896); padding:.5rem; border-radius:.5rem; flex-wrap:wrap; }
+.esperado-29 span { background:oklch(94.6% 0.033 307.174); color:oklch(49.6% 0.265 301.924); font-size:.875rem; line-height:calc(1.25 / .875); padding:.25rem .75rem; border-radius:9999px; white-space:nowrap; }
+
+.esperado-30 { position:relative; width:16rem; height:10rem; background:oklch(27.9% 0.041 260.031); border-radius:.5rem; }
+.esperado-30 .caixa { background:oklch(82.8% 0.189 84.429); font-weight:700; padding:.5rem 1rem; border-radius:.5rem; position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); }

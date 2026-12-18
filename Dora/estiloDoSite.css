@@ -1,0 +1,16 @@
+/* Aqui vamos editar o estilo do nosso site */
+/* Regras do CSS: */
+/* 1:Voce sempre vai comecar com o nome da Tag que voce quer alterar */
+/* 2:Na sequencia voce vai colocar {} para separar  */
+
+input {
+border-radius: 20px;
+width: 200px;
+height: 300px;
+}
+button{
+    width: 400px;
+    height: 200px;
+    background-color: aqua;
+
+}
